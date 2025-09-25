@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+.env/
+venv/
+ENV/
+*.env
+*.venv
+*.egg-info/
+*.egg
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Data
+*.csv
+*.tsv
+*.dat
+*.db
+*.sqlite
+*.h5
+*.pth
+*.ckpt
+
+# Model files
+*.pt
+*.onnx
+*.pb
+
+# Other
+*.bak
+*.tmp
+
+# Node
+node_modules/
